@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://github.com/Dong79?tab=repositories"><img src="https://img.shields.io/badge/Open%20to-Backend%20%2F%20Full--Stack%20roles-2ea44f?style=flat-square" /></a>
-  <img src="https://img.shields.io/badge/Ex--Google-4285F4?style=flat-square&logo=google&logoColor=white" />
+  <!-- <img src="https://img.shields.io/badge/Ex--Google-4285F4?style=flat-square&logo=google&logoColor=white" /> -->
   <img src="https://img.shields.io/badge/MSCS-Santa%20Clara%20University-9e1b32?style=flat-square" />
   <img src="https://komarev.com/ghpvc/?username=Dong79&style=flat-square&color=blue&label=Profile+views" />
 </p>
